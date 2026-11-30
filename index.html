@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Minhas Contas</title>
+<meta name="theme-color" content="#0f6e56">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Contas">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.28.1/lib/msal-browser.min.js"></script>
+</head>
+<body>
+<header class="topo">
+  <h1 id="titulo">Minhas Contas</h1>
+  <button id="recarregar" class="icone-btn" aria-label="Recarregar da planilha" title="Recarregar da planilha">↻</button>
+</header>
+<main id="tela"></main>
+<nav id="abas" class="abas" aria-label="Telas"></nav>
+<script type="module" src="app.js"></script>
+</body>
+</html>
